@@ -1,0 +1,21 @@
+@* Solo estructura HTML, la lógica está en Tarjeta.razor.cs *@
+@*el componente mantiene una conexión activa con el servidor usando SignalR, entonces*@
+@rendermode InteractiveServer
+@* Si está cargando muestra el spinner *@
+@if (isLoading) //muestra
+{
+    <p>Cargando...</p>
+}
+else @*(cuando isLoading es false) muestra la tarjeta*@
+{
+    @* Cuando termina de cargar muestra la tarjeta *@
+    <div class="tarjeta" style="border-color: @Color;">@*aplica el color del parámetro directamente al borde. Si le pasás "red" el borde es rojo, si le pasás "green" es verde, etc.*@
+
+        @* Titulo que viene del parametro *@
+        <h3 class="tarjeta-titulo">@Titulo</h3>
+
+        @* Descripcion que viene del parametro *@
+        <p class="tarjeta-descripcion">@Descripcion</p>
+
+    </div>
+}

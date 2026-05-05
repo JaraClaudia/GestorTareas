@@ -1,0 +1,22 @@
+/* Estilo principal de la tarjeta */
+.tarjeta[b-qhj09odrob] {
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px;
+    width: 250px;
+    display: inline-block;
+    box-shadow: 2px 2px 5px gray;
+}
+
+/* Estilo del título */
+.tarjeta-titulo[b-qhj09odrob] {
+    color: #007bff;
+    font-size: 18px;
+}
+
+/* Estilo de la descripción */
+.tarjeta-descripcion[b-qhj09odrob] {
+    color: #333;
+    font-size: 14px;
+}

@@ -1,0 +1,125 @@
+/* Estilo para cada campo del formulario */
+.campo {
+    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+/* Estilo para las etiquetas */
+.campo label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Estilo para los inputs */
+.campo input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Estilo para el aviso de error */
+.aviso-error {
+    color: red;
+    font-size: 14px;
+}
+
+/* Estilo para el boton limpiar */
+.btn-limpiar {
+    margin: 10px 0;
+    padding: 8px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Estilo para el resumen */
+.resumen {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    width: 300px;
+}
+/* Estilo general para cada campo del formulario:
+   - Margen para separar los campos
+   - Flexbox en columna para que label e input estén uno debajo del otro
+   - Ancho fijo de 300px para uniformidad */
+.campo {
+    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+/* Estilo para las etiquetas:
+   - Negrita para destacar
+   - Margen inferior para separar del input */
+.campo label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Estilo para los inputs:
+   - Padding interno para que el texto no quede pegado al borde
+   - Borde gris claro
+   - Bordes redondeados
+   - Fuente más cómoda para leer */
+.campo input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Estilo para el aviso de error:
+   - Texto en rojo
+   - Tamaño de fuente más pequeño */
+.aviso-error {
+    color: red;
+    font-size: 14px;
+}
+
+/* Estilo para el botón limpiar:
+   - Margen superior para separarlo de los campos
+   - Padding interno para hacerlo más grande
+   - Fondo rojo con texto blanco
+   - Sin borde, con esquinas redondeadas
+   - Cursor tipo "mano" al pasar por encima */
+.btn-limpiar {
+    margin: 10px 0;
+    padding: 8px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Estilo para el resumen:
+   - Margen superior para separarlo del formulario
+   - Fondo gris claro
+   - Padding interno para que el texto no quede pegado
+   - Bordes redondeados
+   - Ancho fijo de 300px para que coincida con los campos */
+.resumen {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    width: 300px;
+}
+
+/* Estilo para el contador de caracteres:
+   - Fuente más pequeña
+   - Color gris para que no compita con el texto principal
+   - Margen superior mínimo para separarlo del input */
+.contador {
+    font-size: 12px;
+    color: #555;
+    margin-top: 3px;
+}

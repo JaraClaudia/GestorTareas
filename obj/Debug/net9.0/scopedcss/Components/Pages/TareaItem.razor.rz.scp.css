@@ -1,0 +1,42 @@
+/* Estilo base para cada tarea */
+.tarjeta-tarea[b-x1z1w0hqs6] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Tema claro */
+.tema-claro[b-x1z1w0hqs6] {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Tema oscuro */
+.tema-oscuro[b-x1z1w0hqs6] {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+/* Boton completar */
+.btn-completar[b-x1z1w0hqs6] {
+    padding: 5px 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Boton eliminar */
+.btn-eliminar[b-x1z1w0hqs6] {
+    padding: 5px 10px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}

@@ -1,0 +1,22 @@
+@using GestorTareas.Models
+
+@* El estilo cambia segun el tema claro u oscuro *@
+<div class="tarjeta-tarea @(Tema == "oscuro" ? "tema-oscuro" : "tema-claro")">
+
+    @* Muestra el titulo de la tarea *@
+    <span>@Tarea.Titulo</span>
+
+    @* Muestra si esta completada o no *@
+    <span>@(Tarea.Completada ? "Completada" : "Pendiente")</span>
+
+    @* Boton para completar la tarea *@
+    <button class="btn-completar" @onclick="CompletarClick">
+        Completar
+    </button>
+
+    @* Boton para eliminar la tarea *@
+    <button class="btn-eliminar" @onclick="EliminarClick">
+        Eliminar
+    </button>
+
+</div>

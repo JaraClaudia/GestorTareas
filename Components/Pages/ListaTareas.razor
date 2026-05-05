@@ -1,0 +1,32 @@
+@page "/lista-tareas"
+@rendermode InteractiveServer
+@using GestorTareas.Models
+
+<PageTitle>Lista de Tareas</PageTitle>
+
+<h1>Lista de Tareas</h1>
+
+@* Boton para cambiar el tema claro/oscuro *@
+<button class="btn-tema" @onclick="CambiarTema">
+    Tema actual: @tema
+</button>
+
+@* CascadingValue pasa el tema a todos los hijos automaticamente *@
+<CascadingValue Value="@tema">
+
+    @* Muestra cada tarea usando el componente TareaItem *@
+    @foreach (var tarea in tareas)
+    {
+        <TareaItem 
+            Tarea="@tarea"
+            OnCompletar="Completar"
+            OnEliminar="Eliminar" />
+    }
+
+</CascadingValue>
+
+@* Muestra cuantas tareas quedan pendientes *@
+<p class="resumen">
+    Pendientes: @tareas.Count(t => !t.Completada) 
+    de @tareas.Count tareas
+</p>

@@ -1,0 +1,36 @@
+﻿@page "/"
+
+@using GestorTareas.Components.Pages
+
+<PageTitle>Home</PageTitle>
+
+<h1>Mis Tarjetas</h1>
+
+@* Cada tarjeta tiene su propio color de borde *@
+@foreach ((string Titulo, string Descripcion, int Delay, string Color) tarjeta in tarjetas)
+{
+    <Tarjeta 
+        Titulo="@tarjeta.Titulo" 
+        Descripcion="@tarjeta.Descripcion"
+        DelayMs="@tarjeta.Delay"
+        Color="@tarjeta.Color" />
+}
+
+@* Seccion de alertas *@
+<h2>Alertas</h2>
+
+<Alerta Tipo="success" Mensaje="Todo funciono correctamente" />
+<Alerta Tipo="warning" Mensaje="Cuidado con esta accion" />
+<Alerta Tipo="danger" Mensaje="Ocurrio un error grave" />
+
+@code {
+    
+    private List<(string Titulo, string Descripcion, int Delay, string Color)> tarjetas = new()
+    {
+        ("Tarea 1", "Descripcion de la tarea 1", 1000, "red"),
+        ("Tarea 2", "Descripcion de la tarea 2", 2000, "blue"),
+        ("Tarea 3", "Descripcion de la tarea 3", 3000, "green"),
+        ("Tarea 4", "Descripcion de la tarea 4", 4000, "orange"),
+        ("Tarea 5", "Descripcion de la tarea 5", 5000, "purple")
+    };
+}

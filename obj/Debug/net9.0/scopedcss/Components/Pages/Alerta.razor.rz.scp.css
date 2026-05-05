@@ -1,0 +1,29 @@
+/* Estilo base para todas las alertas */
+.alerta[b-vo2wfecwb8] {
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Estilo para success - verde */
+.alerta-success[b-vo2wfecwb8] {
+    background-color: #d4edda;
+    border: 2px solid #28a745;
+    color: #155724;
+}
+
+/* Estilo para warning - amarillo */
+.alerta-warning[b-vo2wfecwb8] {
+    background-color: #fff3cd;
+    border: 2px solid #ffc107;
+    color: #856404;
+}
+
+/* Estilo para danger - rojo */
+.alerta-danger[b-vo2wfecwb8] {
+    background-color: #f8d7da;
+    border: 2px solid #dc3545;
+    color: #721c24;
+}

@@ -1,0 +1,73 @@
+@page "/registro"
+@rendermode InteractiveServer
+
+<PageTitle>Registro</PageTitle>
+
+<h1>Formulario de Registro</h1>
+
+@* Campo nombre con contador de caracteres *@
+<div class="campo">
+    <label>Nombre:</label>
+    <!-- El binding bidireccional mantiene sincronizado el valor de 'nombre' -->
+    <input type="text" @bind="nombre" @bind:event="oninput" maxlength="50" />
+    <!-- Muestra en tiempo real cuántos caracteres lleva escritos -->
+    <p class="contador">Caracteres: @nombre.Length / 50</p>
+</div>
+
+@* Campo email *@
+<div class="campo">
+    <label>Email:</label>
+    <!-- Binding bidireccional con la variable 'email' -->
+    <input type="email" @bind="email" @bind:event="oninput" />
+</div>
+
+@* Campo contraseña *@
+<div class="campo">
+    <label>Contraseña:</label>
+    <!-- Binding bidireccional con la variable 'contrasena' -->
+    <input type="password" @bind="contrasena" @bind:event="oninput" />
+</div>
+
+@* Aviso si la contraseña es muy corta *@
+@if (contrasena.Length > 0 && !contrasenaValida)
+{
+    <!-- Solo aparece si la contraseña tiene menos de 8 caracteres -->
+    <p class="aviso-error">La contraseña debe tener al menos 8 caracteres</p>
+}
+
+@* Campo fecha de nacimiento *@
+<div class="campo">
+    <label>Fecha de nacimiento:</label>
+    <!-- El atributo 'max' limita la fecha seleccionable -->
+    <input type="date" 
+           @bind="fechaNacimiento" 
+           @bind:event="oninput" 
+           max="@DateTime.Today.AddYears(-0).ToString("yyyy-MM-dd")"
+           min="@DateTime.Today.AddYears(-120).ToString("yyyy-MM-dd")" />
+</div>
+
+
+@if (fechaNacimiento != DateTime.MinValue)
+{
+    <!-- Calcula y muestra la edad en tiempo real -->
+    <p>Edad: @CalcularEdad(fechaNacimiento) años</p>
+}
+
+@* Selector de color *@
+<div class="campo">
+    <label>Color preferido:</label>
+    <!-- Binding con la variable 'colorSeleccionado' -->
+    <input type="color" @bind="colorSeleccionado" @bind:event="oninput" />
+</div>
+
+@* Botón limpiar *@
+<button class="btn-limpiar" @onclick="Limpiar">Limpiar</button>
+
+@* Resumen en tiempo real con color dinámico *@
+<div class="resumen" style="color:@colorSeleccionado">
+    <h3>Resumen:</h3>
+    <p>Nombre: @nombre</p>
+    <p>Email: @email</p>
+    <p>Contraseña: @(contrasenaValida ? "Válida" : "Inválida")</p>
+    <p>Fecha de nacimiento: @fechaNacimiento.ToShortDateString()</p>
+</div>

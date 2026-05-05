@@ -1,0 +1,31 @@
+﻿@page "/counter"
+@rendermode InteractiveServer
+
+<!-- Título de la página -->
+<PageTitle>Counter</PageTitle>
+
+<!-- Encabezado visible -->
+<h1>Counter</h1>
+
+<!-- Muestra el valor actual MULTIPLICADO POR 2 -->
+<p role="status">Current count: @(currentCount * 2)</p>
+
+<!-- Botón que llama a la función IncrementCount al hacer clic -->
+<button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+<!-- Botón de reiniciar el contador a cero -->
+<button class="btn btn-primary" @onclick="Reiniciar">Reiniciar</button>
+
+
+@code {
+    // Variable que guarda el número actual
+    private int currentCount = 0;
+
+    // Función que suma 1 cada vez que se hace clic
+    void IncrementCount()
+    {
+        currentCount++;
+    }
+//Funcion que vuelve el contador a cero
+ void Reiniciar()
+{currentCount =0;}
+}

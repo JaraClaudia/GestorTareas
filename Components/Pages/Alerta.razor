@@ -1,0 +1,23 @@
+@rendermode InteractiveServer
+
+@* Muestra la alerta con la clase CSS segun el tipo *@
+<div class="alerta @ClaseCSS">
+
+    @* Icono segun el tipo *@
+    @if (Tipo == "success")
+    {
+        <span>OK </span>
+    }
+    else if (Tipo == "warning")
+    {
+        <span>Cuidado </span>
+    }
+    else if (Tipo == "danger")
+    {
+        <span>Error </span>
+    }
+
+    @* Mensaje que viene como parametro *@
+    @Mensaje
+
+</div>
